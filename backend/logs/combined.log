@@ -1,0 +1,580 @@
+[2026-05-28 09:14:31] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-28 09:14:31] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-28 09:14:31] INFO: 🌍 Environment: development
+[2026-05-28 11:09:39] ERROR: Migration error: password authentication failed for user "postgres"
+error: password authentication failed for user "postgres"
+    at C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async createTables (C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\src\database\migrate.js:6:18)
+[2026-05-28 11:10:05] ERROR: Migration error: password authentication failed for user "postgres"
+error: password authentication failed for user "postgres"
+    at C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async createTables (C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\src\database\migrate.js:6:18)
+[2026-05-28 11:11:20] INFO: New database connection established
+[2026-05-28 11:11:20] INFO: ✅ Database migration completed successfully
+[2026-05-28 11:11:36] INFO: New database connection established
+[2026-05-28 11:11:37] INFO: ✅ Database seeded successfully
+[2026-05-28 11:14:35] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-28 11:14:35] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-28 11:14:35] INFO: 🌍 Environment: development
+[2026-05-28 12:33:40] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-28 12:33:40] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-28 12:33:40] INFO: 🌍 Environment: development
+[2026-05-28 12:56:20] INFO: ::1 - - [28/May/2026:10:56:20 +0000] "GET /api/health HTTP/1.1" 200 130 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.8521"
+[2026-05-28 12:57:26] INFO: ::1 - - [28/May/2026:10:57:26 +0000] "GET /api/health HTTP/1.1" 200 130 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.8521"
+[2026-05-28 12:57:54] INFO: New database connection established
+[2026-05-28 12:57:54] DEBUG: Executed query
+[2026-05-28 12:57:54] DEBUG: Executed query
+[2026-05-28 12:57:54] INFO: New user registered: test@example.com (attendant)
+[2026-05-28 12:57:54] INFO: ::1 - - [28/May/2026:10:57:54 +0000] "POST /api/auth/register HTTP/1.1" 201 233 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.8521"
+[2026-05-28 13:08:47] INFO: New database connection established
+[2026-05-28 13:08:47] DEBUG: Executed query
+[2026-05-28 13:08:48] DEBUG: Executed query
+[2026-05-28 13:08:48] INFO: New user registered: hope@gmail.com (attendant)
+[2026-05-28 13:08:48] INFO: ::1 - - [28/May/2026:11:08:48 +0000] "POST /api/auth/register HTTP/1.1" 201 234 "http://localhost:5173/register" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:09:51] INFO: New database connection established
+[2026-05-28 13:09:51] DEBUG: Executed query
+[2026-05-28 13:09:52] INFO: User logged in: hope@gmail.com
+[2026-05-28 13:09:52] INFO: ::1 - - [28/May/2026:11:09:52 +0000] "POST /api/auth/login HTTP/1.1" 200 448 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] INFO: New database connection established
+[2026-05-28 13:09:52] INFO: New database connection established
+[2026-05-28 13:09:52] INFO: New database connection established
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] INFO: ::1 - - [28/May/2026:11:09:52 +0000] "GET /api/reports/dashboard HTTP/1.1" 200 266 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] DEBUG: Executed query
+[2026-05-28 13:09:52] INFO: ::1 - - [28/May/2026:11:09:52 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] INFO: ::1 - - [28/May/2026:11:10:02 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 200 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] DEBUG: Executed query
+[2026-05-28 13:10:02] INFO: ::1 - - [28/May/2026:11:10:02 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] INFO: ::1 - - [28/May/2026:11:10:11 +0000] "GET /api/parkings?page=1&limit=10&search=K HTTP/1.1" 200 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] DEBUG: Executed query
+[2026-05-28 13:10:11] INFO: ::1 - - [28/May/2026:11:10:11 +0000] "GET /api/parkings?page=1&limit=10&search=Ki HTTP/1.1" 200 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] INFO: ::1 - - [28/May/2026:11:10:12 +0000] "GET /api/parkings?page=1&limit=10&search=Kig HTTP/1.1" 200 722 "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] INFO: ::1 - - [28/May/2026:11:10:12 +0000] "GET /api/parkings?page=1&limit=10&search=Kiga HTTP/1.1" 200 722 "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] DEBUG: Executed query
+[2026-05-28 13:10:12] INFO: ::1 - - [28/May/2026:11:10:12 +0000] "GET /api/parkings?page=1&limit=10&search=Kigal HTTP/1.1" 200 722 "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] INFO: ::1 - - [28/May/2026:11:10:13 +0000] "GET /api/parkings?page=1&limit=10&search=Kiga HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] DEBUG: Executed query
+[2026-05-28 13:10:13] INFO: ::1 - - [28/May/2026:11:10:13 +0000] "GET /api/parkings?page=1&limit=10&search=Kig HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:14] DEBUG: Executed query
+[2026-05-28 13:10:14] DEBUG: Executed query
+[2026-05-28 13:10:14] DEBUG: Executed query
+[2026-05-28 13:10:14] INFO: ::1 - - [28/May/2026:11:10:14 +0000] "GET /api/parkings?page=1&limit=10&search=Ki HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] INFO: ::1 - - [28/May/2026:11:10:15 +0000] "GET /api/parkings?page=1&limit=10&search=K HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] DEBUG: Executed query
+[2026-05-28 13:10:15] INFO: ::1 - - [28/May/2026:11:10:15 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] INFO: ::1 - - [28/May/2026:11:10:16 +0000] "GET /api/parkings?page=1&limit=10&search=C HTTP/1.1" 200 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] INFO: ::1 - - [28/May/2026:11:10:16 +0000] "GET /api/parkings?page=1&limit=10&search=Ce HTTP/1.1" 200 422 "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] DEBUG: Executed query
+[2026-05-28 13:10:16] INFO: ::1 - - [28/May/2026:11:10:16 +0000] "GET /api/parkings?page=1&limit=10&search=Cen HTTP/1.1" 200 422 "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] INFO: ::1 - - [28/May/2026:11:10:19 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 200 115 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:19] INFO: ::1 - - [28/May/2026:11:10:19 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 200 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] INFO: ::1 - - [28/May/2026:11:10:19 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:19] DEBUG: Executed query
+[2026-05-28 13:10:19] INFO: ::1 - - [28/May/2026:11:10:19 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:10:33] DEBUG: Executed query
+[2026-05-28 13:10:33] DEBUG: Executed query
+[2026-05-28 13:10:33] DEBUG: Executed query
+[2026-05-28 13:10:33] DEBUG: Executed query
+[2026-05-28 13:10:33] INFO: ::1 - - [28/May/2026:11:10:33 +0000] "GET /api/reports/entered?startDate=2026-04-30T22:00:00.000Z&endDate=2026-05-28T10:59:00.000Z&page=1&limit=10 HTTP/1.1" 200 259 "http://localhost:5173/reports" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:15:58] INFO: New database connection established
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] INFO: New database connection established
+[2026-05-28 13:15:58] INFO: New database connection established
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] INFO: New database connection established
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] INFO: ::1 - - [28/May/2026:11:15:58 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] DEBUG: Executed query
+[2026-05-28 13:15:58] INFO: ::1 - - [28/May/2026:11:15:58 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] INFO: ::1 - - [28/May/2026:11:16:02 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] DEBUG: Executed query
+[2026-05-28 13:16:02] INFO: ::1 - - [28/May/2026:11:16:02 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 14:09:09] INFO: New database connection established
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] INFO: ::1 - - [28/May/2026:12:09:09 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] DEBUG: Executed query
+[2026-05-28 14:09:09] INFO: ::1 - - [28/May/2026:12:09:09 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 15:28:32] INFO: New database connection established
+[2026-05-28 15:28:32] DEBUG: Executed query
+[2026-05-28 15:28:32] DEBUG: Executed query
+[2026-05-28 15:28:33] DEBUG: Executed query
+[2026-05-28 15:28:33] INFO: ::1 - - [28/May/2026:13:28:33 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 15:28:33] DEBUG: Executed query
+[2026-05-28 15:28:33] DEBUG: Executed query
+[2026-05-28 15:28:33] DEBUG: Executed query
+[2026-05-28 15:28:33] INFO: ::1 - - [28/May/2026:13:28:33 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 17:56:47] INFO: New database connection established
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] INFO: ::1 - - [28/May/2026:15:56:47 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] DEBUG: Executed query
+[2026-05-28 17:56:47] INFO: ::1 - - [28/May/2026:15:56:47 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-28 18:00:44] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-28 18:00:44] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-28 18:00:44] INFO: 🌍 Environment: development
+[2026-05-29 11:26:49] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:26:49] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:26:49] INFO: 🌍 Environment: development
+[2026-05-29 11:28:26] INFO: ::1 - - [29/May/2026:09:28:26 +0000] "GET /api/docs HTTP/1.1" 301 158 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:26] INFO: ::1 - - [29/May/2026:09:28:26 +0000] "GET /api/docs/ HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:27] INFO: ::1 - - [29/May/2026:09:28:27 +0000] "GET /api/docs/swagger-ui.css HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:27] INFO: ::1 - - [29/May/2026:09:28:27 +0000] "GET /api/docs/swagger-ui-init.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:27] INFO: ::1 - - [29/May/2026:09:28:27 +0000] "GET /api/docs/swagger-ui-standalone-preset.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:27] INFO: ::1 - - [29/May/2026:09:28:27 +0000] "GET /api/docs/swagger-ui-bundle.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:28:28] INFO: ::1 - - [29/May/2026:09:28:28 +0000] "GET /api/docs/favicon-16x16.png HTTP/1.1" 200 665 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.122.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36"
+[2026-05-29 11:29:09] INFO: ::1 - - [29/May/2026:09:29:09 +0000] "GET /api/docs HTTP/1.1" 301 158 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:09] INFO: ::1 - - [29/May/2026:09:29:09 +0000] "GET /api/docs/ HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:09] INFO: ::1 - - [29/May/2026:09:29:09 +0000] "GET /api/docs/swagger-ui-init.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:09] INFO: ::1 - - [29/May/2026:09:29:09 +0000] "GET /api/docs/swagger-ui.css HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:09] INFO: ::1 - - [29/May/2026:09:29:09 +0000] "GET /api/docs/swagger-ui-standalone-preset.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:10] INFO: ::1 - - [29/May/2026:09:29:10 +0000] "GET /api/docs/swagger-ui-bundle.js HTTP/1.1" 200 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:29:11] INFO: ::1 - - [29/May/2026:09:29:11 +0000] "GET /api/docs/favicon-32x32.png HTTP/1.1" 200 628 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:30:26] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:30:32] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:32:23] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:32:30] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:33:00] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:33:00] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:33:00] INFO: 🌍 Environment: development
+[2026-05-29 11:33:09] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:33:09] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:33:09] INFO: 🌍 Environment: development
+[2026-05-29 11:39:04] INFO: New database connection established
+[2026-05-29 11:39:05] DEBUG: Executed query
+[2026-05-29 11:39:05] DEBUG: Executed query
+[2026-05-29 11:39:05] INFO: New user registered: sylvie@gmail.com (attendant)
+[2026-05-29 11:39:05] INFO: ::1 - - [29/May/2026:09:39:05 +0000] "POST /api/auth/register HTTP/1.1" 201 236 "-" "PostmanRuntime/7.53.0"
+[2026-05-29 11:39:22] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:39:42] INFO: New database connection established
+[2026-05-29 11:39:42] DEBUG: Executed query
+[2026-05-29 11:39:42] INFO: ::1 - - [29/May/2026:09:39:42 +0000] "POST /api/auth/register HTTP/1.1" 409 55 "-" "PostmanRuntime/7.53.0"
+[2026-05-29 11:41:05] INFO: New database connection established
+[2026-05-29 11:41:05] DEBUG: Executed query
+[2026-05-29 11:41:06] INFO: User logged in: sylvie@gmail.com
+[2026-05-29 11:41:06] INFO: ::1 - - [29/May/2026:09:41:06 +0000] "POST /api/auth/login HTTP/1.1" 200 453 "-" "PostmanRuntime/7.53.0"
+[2026-05-29 11:47:26] ERROR: 500 - Not allowed by CORS - /api/auth/login - POST - ::1
+[2026-05-29 11:50:52] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:50:52] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:50:52] INFO: 🌍 Environment: development
+[2026-05-29 11:51:14] INFO: ::1 - - [29/May/2026:09:51:14 +0000] "GET /api/docs/ HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:51:14] INFO: ::1 - - [29/May/2026:09:51:14 +0000] "GET /api/docs/swagger-ui.css HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:51:14] INFO: ::1 - - [29/May/2026:09:51:14 +0000] "GET /api/docs/swagger-ui-standalone-preset.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:51:14] INFO: ::1 - - [29/May/2026:09:51:14 +0000] "GET /api/docs/swagger-ui-init.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:51:14] INFO: ::1 - - [29/May/2026:09:51:14 +0000] "GET /api/docs/swagger-ui-bundle.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:51:48] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:54:24] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:54:24] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:54:24] INFO: 🌍 Environment: development
+[2026-05-29 11:55:04] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:55:04] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:55:04] INFO: 🌍 Environment: development
+[2026-05-29 11:55:27] INFO: ::1 - - [29/May/2026:09:55:27 +0000] "GET /api/docs/ HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:28] INFO: ::1 - - [29/May/2026:09:55:28 +0000] "GET /api/docs/swagger-ui.css HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:28] INFO: ::1 - - [29/May/2026:09:55:28 +0000] "GET /api/docs/swagger-ui-bundle.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:28] INFO: ::1 - - [29/May/2026:09:55:28 +0000] "GET /api/docs/swagger-ui-standalone-preset.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:28] INFO: ::1 - - [29/May/2026:09:55:28 +0000] "GET /api/docs/swagger-ui-init.js HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:29] INFO: ::1 - - [29/May/2026:09:55:29 +0000] "GET /api/docs/favicon-32x32.png HTTP/1.1" 304 - "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:55:37] INFO: New database connection established
+[2026-05-29 11:55:37] DEBUG: Executed query
+[2026-05-29 11:55:38] DEBUG: Executed query
+[2026-05-29 11:55:38] INFO: New user registered: jane@xwzparking.rw (attendant)
+[2026-05-29 11:55:38] INFO: ::1 - - [29/May/2026:09:55:38 +0000] "POST /api/auth/register HTTP/1.1" 201 234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 11:56:26] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-29 11:56:26] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-29 11:56:26] INFO: 🌍 Environment: development
+[2026-05-29 12:08:29] INFO: New database connection established
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] INFO: New database connection established
+[2026-05-29 12:08:29] INFO: New database connection established
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] INFO: New database connection established
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] INFO: ::1 - - [29/May/2026:10:08:29 +0000] "GET /api/reports/dashboard HTTP/1.1" 200 266 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] DEBUG: Executed query
+[2026-05-29 12:08:29] INFO: ::1 - - [29/May/2026:10:08:29 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:08:50] DEBUG: Executed query
+[2026-05-29 12:08:51] INFO: User logged in: sylvie@gmail.com
+[2026-05-29 12:08:51] INFO: ::1 - - [29/May/2026:10:08:51 +0000] "POST /api/auth/login HTTP/1.1" 200 453 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] INFO: ::1 - - [29/May/2026:10:08:51 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] DEBUG: Executed query
+[2026-05-29 12:08:51] INFO: ::1 - - [29/May/2026:10:08:51 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] INFO: ::1 - - [29/May/2026:10:09:10 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 200 115 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] INFO: ::1 - - [29/May/2026:10:09:10 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 200 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] INFO: ::1 - - [29/May/2026:10:09:10 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] DEBUG: Executed query
+[2026-05-29 12:09:10] INFO: ::1 - - [29/May/2026:10:09:10 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] INFO: ::1 - - [29/May/2026:10:09:13 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] DEBUG: Executed query
+[2026-05-29 12:09:13] INFO: ::1 - - [29/May/2026:10:09:13 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] INFO: ::1 - - [29/May/2026:10:09:15 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] DEBUG: Executed query
+[2026-05-29 12:09:15] INFO: ::1 - - [29/May/2026:10:09:15 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] INFO: ::1 - - [29/May/2026:10:09:20 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] DEBUG: Executed query
+[2026-05-29 12:09:20] INFO: ::1 - - [29/May/2026:10:09:20 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] INFO: ::1 - - [29/May/2026:10:09:24 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] INFO: ::1 - - [29/May/2026:10:09:24 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] INFO: ::1 - - [29/May/2026:10:09:24 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:24] DEBUG: Executed query
+[2026-05-29 12:09:24] INFO: ::1 - - [29/May/2026:10:09:24 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:39] DEBUG: Executed query
+[2026-05-29 12:09:39] INFO: Car entry: RAL 879 at KGL-002 - Ticket: TKT-MPQRFVVC-CZI2
+[2026-05-29 12:09:39] INFO: ::1 - - [29/May/2026:10:09:39 +0000] "POST /api/entries HTTP/1.1" 201 376 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:39] DEBUG: Executed query
+[2026-05-29 12:09:39] DEBUG: Executed query
+[2026-05-29 12:09:39] DEBUG: Executed query
+[2026-05-29 12:09:39] INFO: ::1 - - [29/May/2026:10:09:39 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 200 508 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] INFO: ::1 - - [29/May/2026:10:09:56 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] INFO: ::1 - - [29/May/2026:10:09:56 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:56] INFO: New database connection established
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] INFO: ::1 - - [29/May/2026:10:09:56 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 200 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] DEBUG: Executed query
+[2026-05-29 12:09:56] INFO: ::1 - - [29/May/2026:10:09:56 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:08] DEBUG: Executed query
+[2026-05-29 12:10:08] DEBUG: Executed query
+[2026-05-29 12:10:08] INFO: ::1 - - [29/May/2026:10:10:08 +0000] "GET /api/entries/ticket/TKT-MPQRFVVC-CZI2 HTTP/1.1" 200 436 "http://localhost:5173/exit" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:13] DEBUG: Executed query
+[2026-05-29 12:10:13] INFO: Car exit: RAL 879 from KGL-002 - Charged: 300 RWF
+[2026-05-29 12:10:13] INFO: ::1 - - [29/May/2026:10:10:13 +0000] "PUT /api/entries/exit/TKT-MPQRFVVC-CZI2 HTTP/1.1" 200 404 "http://localhost:5173/exit" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] INFO: ::1 - - [29/May/2026:10:10:27 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 200 532 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] INFO: ::1 - - [29/May/2026:10:10:27 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:27] INFO: New database connection established
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] INFO: ::1 - - [29/May/2026:10:10:27 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 200 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] DEBUG: Executed query
+[2026-05-29 12:10:27] INFO: ::1 - - [29/May/2026:10:10:27 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] INFO: New database connection established
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] INFO: New database connection established
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] INFO: ::1 - - [29/May/2026:10:10:32 +0000] "GET /api/reports/dashboard HTTP/1.1" 200 448 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] DEBUG: Executed query
+[2026-05-29 12:10:32] INFO: ::1 - - [29/May/2026:10:10:32 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] INFO: ::1 - - [29/May/2026:10:10:50 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] INFO: ::1 - - [29/May/2026:10:10:50 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] INFO: ::1 - - [29/May/2026:10:10:50 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:50] DEBUG: Executed query
+[2026-05-29 12:10:50] INFO: ::1 - - [29/May/2026:10:10:50 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:10:55] DEBUG: Executed query
+[2026-05-29 12:10:55] DEBUG: Executed query
+[2026-05-29 12:10:55] DEBUG: Executed query
+[2026-05-29 12:10:55] INFO: ::1 - - [29/May/2026:10:10:55 +0000] "GET /api/entries?page=1&limit=10&status=parked HTTP/1.1" 200 115 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:09] DEBUG: Executed query
+[2026-05-29 12:11:09] INFO: Car entry: RAI 324 at KGL-004 - Ticket: TKT-MPQRHT8V-R5C1
+[2026-05-29 12:11:09] INFO: ::1 - - [29/May/2026:10:11:09 +0000] "POST /api/entries HTTP/1.1" 201 381 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:09] DEBUG: Executed query
+[2026-05-29 12:11:09] DEBUG: Executed query
+[2026-05-29 12:11:09] DEBUG: Executed query
+[2026-05-29 12:11:09] INFO: ::1 - - [29/May/2026:10:11:09 +0000] "GET /api/entries?page=1&limit=10&status=parked HTTP/1.1" 200 513 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:13] DEBUG: Executed query
+[2026-05-29 12:11:13] DEBUG: Executed query
+[2026-05-29 12:11:13] DEBUG: Executed query
+[2026-05-29 12:11:13] INFO: New database connection established
+[2026-05-29 12:11:13] DEBUG: Executed query
+[2026-05-29 12:11:13] INFO: New database connection established
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] INFO: ::1 - - [29/May/2026:10:11:14 +0000] "GET /api/reports/dashboard HTTP/1.1" 200 635 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] DEBUG: Executed query
+[2026-05-29 12:11:14] INFO: ::1 - - [29/May/2026:10:11:14 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] INFO: ::1 - - [29/May/2026:10:11:30 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 200 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] DEBUG: Executed query
+[2026-05-29 12:11:30] INFO: ::1 - - [29/May/2026:10:11:30 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:12:51] INFO: New database connection established
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] INFO: New database connection established
+[2026-05-29 12:12:51] INFO: New database connection established
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] INFO: New database connection established
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] INFO: ::1 - - [29/May/2026:10:12:51 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] DEBUG: Executed query
+[2026-05-29 12:12:51] INFO: ::1 - - [29/May/2026:10:12:51 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] INFO: ::1 - - [29/May/2026:10:12:52 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] DEBUG: Executed query
+[2026-05-29 12:12:52] INFO: ::1 - - [29/May/2026:10:12:52 +0000] "GET /api/parkings?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/parkings" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:06] DEBUG: Executed query
+[2026-05-29 12:13:06] DEBUG: Executed query
+[2026-05-29 12:13:06] DEBUG: Executed query
+[2026-05-29 12:13:06] DEBUG: Executed query
+[2026-05-29 12:13:06] INFO: ::1 - - [29/May/2026:10:13:06 +0000] "GET /api/reports/outgoing?startDate=2026-04-30T22:00:00.000Z&endDate=2026-05-29T10:08:00.000Z&parkingCode=KGL-002&page=1&limit=10 HTTP/1.1" 200 255 "http://localhost:5173/reports" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] INFO: ::1 - - [29/May/2026:10:13:14 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] DEBUG: Executed query
+[2026-05-29 12:13:14] INFO: ::1 - - [29/May/2026:10:13:14 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] INFO: ::1 - - [29/May/2026:10:13:24 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] DEBUG: Executed query
+[2026-05-29 12:13:24] INFO: ::1 - - [29/May/2026:10:13:24 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] INFO: ::1 - - [29/May/2026:10:13:28 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 200 931 "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] INFO: ::1 - - [29/May/2026:10:13:28 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 200 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] INFO: ::1 - - [29/May/2026:10:13:28 +0000] "GET /api/entries?page=1&limit=10 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:28] DEBUG: Executed query
+[2026-05-29 12:13:28] INFO: ::1 - - [29/May/2026:10:13:28 +0000] "GET /api/parkings?limit=100 HTTP/1.1" 304 - "http://localhost:5173/entries" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:13:55] DEBUG: Executed query
+[2026-05-29 12:13:55] DEBUG: Executed query
+[2026-05-29 12:13:55] DEBUG: Executed query
+[2026-05-29 12:13:55] DEBUG: Executed query
+[2026-05-29 12:13:55] INFO: ::1 - - [29/May/2026:10:13:55 +0000] "GET /api/reports/entered?startDate=2026-04-30T22:00:00.000Z&endDate=2026-05-29T10:08:00.000Z&parkingCode=KGL-002&page=1&limit=10 HTTP/1.1" 200 259 "http://localhost:5173/reports" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-29 12:14:23] DEBUG: Executed query
+[2026-05-29 12:14:23] DEBUG: Executed query
+[2026-05-29 12:14:23] DEBUG: Executed query
+[2026-05-29 12:14:23] DEBUG: Executed query
+[2026-05-29 12:14:23] INFO: ::1 - - [29/May/2026:10:14:23 +0000] "GET /api/reports/entered?startDate=2026-04-30T22:00:00.000Z&endDate=2026-05-29T10:10:00.000Z&parkingCode=KGL-002&page=1&limit=10 HTTP/1.1" 200 620 "http://localhost:5173/reports" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 20:59:11] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-30 20:59:11] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-30 20:59:11] INFO: 🌍 Environment: development
+[2026-05-30 20:59:49] INFO: ::1 - - [30/May/2026:18:59:49 +0000] "GET /api/reports/dashboard HTTP/1.1" 401 64 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 20:59:49] INFO: ::1 - - [30/May/2026:18:59:49 +0000] "GET /api/reports/dashboard HTTP/1.1" 401 64 "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 21:00:06] INFO: New database connection established
+[2026-05-30 21:00:06] DEBUG: Executed query
+[2026-05-30 21:00:06] INFO: ::1 - - [30/May/2026:19:00:06 +0000] "POST /api/auth/login HTTP/1.1" 401 56 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 21:01:10] INFO: New database connection established
+[2026-05-30 21:01:10] DEBUG: Executed query
+[2026-05-30 21:01:11] DEBUG: Executed query
+[2026-05-30 21:01:11] INFO: New user registered: sylvieuwera71@gmail.com (attendant)
+[2026-05-30 21:01:11] INFO: ::1 - - [30/May/2026:19:01:11 +0000] "POST /api/auth/register HTTP/1.1" 201 243 "http://localhost:5173/register" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 21:01:33] DEBUG: Executed query
+[2026-05-30 21:01:34] INFO: User logged in: sylvieuwera71@gmail.com
+[2026-05-30 21:01:34] INFO: ::1 - - [30/May/2026:19:01:34 +0000] "POST /api/auth/login HTTP/1.1" 200 469 "http://localhost:5173/login" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] INFO: New database connection established
+[2026-05-30 21:01:34] INFO: New database connection established
+[2026-05-30 21:01:34] INFO: New database connection established
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] INFO: ::1 - - [30/May/2026:19:01:34 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] DEBUG: Executed query
+[2026-05-30 21:01:34] INFO: ::1 - - [30/May/2026:19:01:34 +0000] "GET /api/reports/dashboard HTTP/1.1" 304 - "http://localhost:5173/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+[2026-05-31 14:31:10] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-31 14:31:10] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-31 14:31:10] INFO: 🌍 Environment: development
+[2026-05-31 18:20:28] INFO: 🚀 XWZ Parking API running on http://localhost:5000
+[2026-05-31 18:20:28] INFO: 📚 Swagger docs at http://localhost:5000/api/docs
+[2026-05-31 18:20:28] INFO: 🌍 Environment: development

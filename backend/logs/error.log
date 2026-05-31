@@ -1,0 +1,17 @@
+[2026-05-28 11:09:39] ERROR: Migration error: password authentication failed for user "postgres"
+error: password authentication failed for user "postgres"
+    at C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async createTables (C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\src\database\migrate.js:6:18)
+[2026-05-28 11:10:05] ERROR: Migration error: password authentication failed for user "postgres"
+error: password authentication failed for user "postgres"
+    at C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async createTables (C:\Users\user\Downloads\Sylvie\Y3\NE_Practicals\answers\restful\backend\src\database\migrate.js:6:18)
+[2026-05-29 11:30:26] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:30:32] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:32:23] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:32:30] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:39:22] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
+[2026-05-29 11:47:26] ERROR: 500 - Not allowed by CORS - /api/auth/login - POST - ::1
+[2026-05-29 11:51:48] ERROR: 500 - Not allowed by CORS - /api/auth/register - POST - ::1
